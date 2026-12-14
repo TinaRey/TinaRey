@@ -25,7 +25,7 @@ Interested in applied AI, machine learning systems and real-world applications.
 - **ImVitro — [A Hybrid Artificial Intelligence Model Leveraging Multi-centric Clinical Data](https://doi.org/10.1093/humrep/dead023)** (*Human Reproduction*, 2023)
 
   - Data preparation for a multi-centric study combining embryo time-lapse videos and clinical data.
-  - Trained video-based deep learning models (3D-ResNet, LSTM) on embryo time-lapse videos.
+  - Trained video-based deep learning models (3D-ResNet, CNN + LSTM) on embryo time-lapse videos.
   - Contributed to the development and evaluation of a hybrid prediction approach combining video-based predictions and clinical features.
 
 ## Education
